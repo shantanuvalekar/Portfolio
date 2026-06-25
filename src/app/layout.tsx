@@ -74,12 +74,12 @@ export const metadata = {
     title: "Shantanu Valekar - IT Trainer & Full-Stack Developer",
     description:
       "Shantanu Valekar is a Pune-based IT Trainer & Full-Stack Developer specializing in scalable frontend architecture and performance optimization.",
-    url: "https://shantanuvalekar.live",
+    url: "https://shantanuvalekar.vercel.app",       // ✅ fixed
     siteName: "Shantanu Portfolio",
     type: "website",
     images: [
       {
-        url: "https://shantanuvalekar.live/og-image.png", // ✅ absolute URL
+        url: "https://shantanuvalekar.vercel.app/og-image.png",  // ✅ fixed
         width: 1200,
         height: 630,
         alt: "Shantanu Valekar - IT Trainer & Full-Stack Developer",
@@ -91,6 +91,6 @@ export const metadata = {
     title: "Shantanu Valekar | Frontend Engineer",
     description:
       "Frontend Engineer specializing in React.js and scalable UI architecture.",
-    images: ["https://shantanuvalekar.live/og-image.png"], // ✅ absolute URL
+    images: ["https://shantanuvalekar.vercel.app/og-image.png"],  // ✅ fixed
   },
 };
