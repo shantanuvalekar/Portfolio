@@ -179,7 +179,7 @@ export default function Hero() {
         </p> */}
 
         <h2 className="text-4xl font-bold bg-linear-to-r from-orange-500 via-amber-500 to-yellow-400 bg-clip-text text-transparent">
-         IT Trainer • Full-Stack Developer
+         IT Trainer • <br></br>Full-Stack Developer
         </h2>
 
         <p className="text-[0.9rem] mt-2 text-gray-400">
