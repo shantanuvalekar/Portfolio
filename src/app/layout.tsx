@@ -34,12 +34,8 @@ export default function RootLayout({
             <SoundButton />
           </LenisProvider>
         </AudioProvider>
-
-
         <Analytics />
         <SpeedInsights />
-
-
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -47,7 +43,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Shantanu Valekar",
-              url: "https://Shantanuvalekar.live",
+              url: "https://shantanuvalekar.live",
               jobTitle: "React Developer",
               address: {
                 "@type": "PostalAddress",
@@ -56,7 +52,7 @@ export default function RootLayout({
               },
               sameAs: [
                 "https://github.com/ShantanuValekar",
-                "https://www.linkedin.com/in/shantanu-valekar/"
+                "https://www.linkedin.com/in/shantanu-valekar/",
               ],
             }),
           }}
@@ -66,25 +62,27 @@ export default function RootLayout({
   );
 }
 
-// SEO Data
+// SEO Metadata
 export const metadata = {
   title: {
     default: "Shantanu Valekar - IT Trainer & Full-Stack Developer",
     template: "%s | Shantanu Valekar",
   },
-  description: "Shantanu Valekar is a Pune-based React Developer specializing in scalable frontend architecture and performance optimization.",
+  description:
+    "Shantanu Valekar is a Pune-based React Developer specializing in scalable frontend architecture and performance optimization.",
   openGraph: {
     title: "Shantanu Valekar - IT Trainer & Full-Stack Developer",
     description:
       "Shantanu Valekar is a Pune-based IT Trainer & Full-Stack Developer specializing in scalable frontend architecture and performance optimization.",
-    url: "https://Shantanuvalekar.live",
+    url: "https://shantanuvalekar.live",
     siteName: "Shantanu Portfolio",
     type: "website",
     images: [
       {
-        url: "/og-image.png",
+        url: "https://shantanuvalekar.live/og-image.png", // ✅ absolute URL
         width: 1200,
         height: 630,
+        alt: "Shantanu Valekar - IT Trainer & Full-Stack Developer",
       },
     ],
   },
@@ -93,6 +91,6 @@ export const metadata = {
     title: "Shantanu Valekar | Frontend Engineer",
     description:
       "Frontend Engineer specializing in React.js and scalable UI architecture.",
-    images: ["/og-image.png"],
+    images: ["https://shantanuvalekar.live/og-image.png"], // ✅ absolute URL
   },
 };
